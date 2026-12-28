@@ -8,7 +8,8 @@ Sinh viên hay tiêu quá tay vì không ghi lại các khoản chi. Ứng dụn
 ## 2. Trao đổi với AI và prompt cuối cùng
 Em gửi đề bài cho Claude. Claude đề xuất ý tưởng sổ chi tiêu và soạn prompt, em dùng prompt đó cho Google AI Studio.
 
-<img src="images/01-y-tuong-prompt.png" width="600">
+<img width="665" height="806" alt="image" src="https://github.com/user-attachments/assets/5ffa5032-64b2-4e90-91b4-628bb16cc20b" />
+
 
 Prompt:
 
@@ -34,7 +35,7 @@ Prompt:
 ## 3. Sinh mã bằng Google AI Studio
 AI Studio sinh ứng dụng và README.md. Em chạy thử trên máy ảo trong trình duyệt: số dư tính đúng, cảnh báo cam ở mức 81%, cảnh báo đỏ ở mức 101%, màn hình thống kê hiển thị theo danh mục.
 
-<img src="images/02-aistudio-sinh-code.png" width="600">
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/d5942018-4826-4f7d-85bf-1e7deb84376b" />
 
 Vấn đề phát hiện: khoản thu nhập vẫn dùng danh mục chi tiêu. Yêu cầu sửa:
 
@@ -43,7 +44,7 @@ Vấn đề phát hiện: khoản thu nhập vẫn dùng danh mục chi tiêu. Y
 ## 4. Đẩy mã lên GitHub
 Em kết nối AI Studio với tài khoản GitHub, tạo repo công khai `so-chi-tieu-sinh-vien` và đẩy mã nguồn lên.
 
-<img src="images/03-push-github.png" width="600">
+<img width="1302" height="732" alt="image" src="https://github.com/user-attachments/assets/e8c7cd23-e5ce-4eb9-a9b9-8da94eb2b5fa" />
 
 ## 5. Clone và biên dịch bằng Android Studio
 (Điền sau khi làm.)
