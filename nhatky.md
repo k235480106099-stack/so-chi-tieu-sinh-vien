@@ -47,14 +47,15 @@ Em kết nối AI Studio với tài khoản GitHub, tạo repo công khai `so-ch
 <img width="1302" height="732" alt="image" src="https://github.com/user-attachments/assets/e8c7cd23-e5ce-4eb9-a9b9-8da94eb2b5fa" />
 
 ## 5. Clone và biên dịch bằng Android Studio
-(Điền sau khi làm.)
 
-<img src="images/04-android-studio-build.png" width="600">
+<img width="1919" height="1079" alt="Screenshot 2026-12-28 213904" src="https://github.com/user-attachments/assets/1a6fb7db-7556-4e3d-9d9e-923db3de9c0c" />
+
 
 ## 6. Chạy thử
-Thiết bị: (tên điện thoại hoặc máy ảo)
+Thiết bị: (Android studio)
 
-<img src="images/05-app-chay-tren-dien-thoai.png" width="600">
+<img width="1919" height="1079" alt="Screenshot 2026-12-28 214014" src="https://github.com/user-attachments/assets/80061dab-e490-42a4-8de9-06a0cc296ee8" />
+
 
 ## 7. Kết quả và hạn chế
 (Chức năng nào chạy tốt, chức năng nào chưa.)
