@@ -1,0 +1,80 @@
+<resources>
+    <string name="app_name">Sổ Chi Tiêu Sinh Viên</string>
+    <string name="tab_home">Trang chủ</string>
+    <string name="tab_stats">Thống kê</string>
+    <string name="action_add_transaction">Thêm giao dịch</string>
+    <string name="action_edit_transaction">Sửa giao dịch</string>
+    <string name="action_delete">Xoá</string>
+    <string name="action_cancel">Huỷ</string>
+    <string name="action_save">Lưu</string>
+    <string name="action_prev_month">Tháng trước</string>
+    <string name="action_next_month">Tháng sau</string>
+    <string name="action_set_budget">Đặt hạn mức</string>
+    <string name="action_edit_budget">Sửa hạn mức</string>
+    <string name="action_clear_budget">Gỡ hạn mức</string>
+    <string name="action_toggle_theme">Chuyển chế độ sáng hoặc tối</string>
+    <string name="action_close">Đóng</string>
+    <string name="action_choose_date">Chọn ngày</string>
+    <string name="action_today">Tháng này</string>
+
+    <string name="label_balance">Số dư tháng</string>
+    <string name="label_income">Tổng thu</string>
+    <string name="label_expense">Tổng chi</string>
+    <string name="label_type_income">Thu nhập</string>
+    <string name="label_type_expense">Chi tiêu</string>
+    <string name="label_amount">Số tiền (₫)</string>
+    <string name="label_category">Danh mục</string>
+    <string name="label_date">Ngày giao dịch</string>
+    <string name="label_note">Ghi chú (không bắt buộc)</string>
+    <string name="hint_note">Ví dụ: Cơm trưa căng tin, gửi xe…</string>
+    <string name="hint_amount">Ví dụ: 50000</string>
+    <string name="label_budget_title">Hạn mức chi tiêu tháng</string>
+    <string name="label_budget_not_set">Chưa đặt hạn mức chi tiêu cho tháng này</string>
+    <string name="label_budget_limit">Hạn mức (₫)</string>
+    <string name="label_apply_default_budget">Áp dụng làm mặc định cho các tháng khác chưa đặt hạn mức</string>
+    <string name="label_recent_transactions">Giao dịch gần đây</string>
+    <string name="label_stats_title">Chi tiêu theo danh mục</string>
+    <string name="label_stats_total">Tổng chi trong tháng</string>
+    <string name="label_stats_empty_title">Chưa có khoản chi nào</string>
+    <string name="label_stats_empty_desc">Thêm khoản chi tiêu trong tháng này để xem biểu đồ phân bổ theo từng danh mục.</string>
+    <string name="label_home_empty_title">Sổ tháng này đang trống</string>
+    <string name="label_home_empty_desc">Bấm nút + để ghi lại khoản thu hoặc chi đầu tiên của bạn.</string>
+    <string name="label_filter_all">Tất cả</string>
+
+    <string name="cat_food">Ăn uống</string>
+    <string name="cat_transport">Đi lại</string>
+    <string name="cat_study">Học tập</string>
+    <string name="cat_housing">Nhà trọ</string>
+    <string name="cat_entertainment">Giải trí</string>
+    <string name="cat_family_support">Gia đình gửi</string>
+    <string name="cat_part_time">Làm thêm</string>
+    <string name="cat_scholarship">Học bổng</string>
+    <string name="cat_other">Khác</string>
+
+    <string name="error_amount_invalid">Vui lòng nhập số nguyên lớn hơn 0</string>
+    <string name="error_budget_invalid">Hạn mức phải là số nguyên lớn hơn 0</string>
+
+    <string name="dialog_delete_title">Xác nhận xoá giao dịch</string>
+    <string name="dialog_delete_message">Bạn có chắc chắn muốn xoá giao dịch này không? Hành động này không thể hoàn tác.</string>
+    <string name="dialog_budget_title">Đặt hạn mức chi tiêu</string>
+    <string name="dialog_budget_subtitle">Ứng dụng sẽ cảnh báo màu cam khi đạt 80% và màu đỏ khi vượt hạn mức.</string>
+
+    <string name="warning_budget_80">Sắp chạm hạn mức (đã dùng %1$d%%)</string>
+    <string name="warning_budget_exceeded">Đã vượt hạn mức (%1$d%%)</string>
+    <string name="status_budget_safe">Trong hạn mức an toàn (%1$d%%)</string>
+    <string name="status_budget_remaining">Còn lại: %1$s</string>
+    <string name="status_budget_over">Vượt quá: %1$s</string>
+
+    <string name="cd_empty_illustration">Minh hoạ sổ chi tiêu sinh viên trống</string>
+    <string name="cd_delete_transaction">Xoá giao dịch</string>
+    <string name="cd_edit_transaction">Sửa giao dịch</string>
+    <string name="label_quick_amounts">Gợi ý nhanh</string>
+    <string name="label_transaction_count">%1$d giao dịch</string>
+    <string name="label_avg_per_day">Trung bình/ngày</string>
+    <string name="label_top_category">Chi nhiều nhất</string>
+    <string name="snackbar_saved">Đã lưu giao dịch</string>
+    <string name="snackbar_updated">Đã cập nhật giao dịch</string>
+    <string name="snackbar_deleted">Đã xoá giao dịch</string>
+    <string name="snackbar_budget_saved">Đã lưu hạn mức tháng</string>
+    <string name="snackbar_budget_cleared">Đã gỡ hạn mức tháng</string>
+</resources>

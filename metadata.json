@@ -1,0 +1,6 @@
+{
+  "name": "Sổ Chi Tiêu Sinh Viên",
+  "description": "Ứng dụng quản lý thu chi hằng ngày, thống kê danh mục và cảnh báo hạn mức tháng dành cho sinh viên. Lưu trữ cục bộ offline bằng Room.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
